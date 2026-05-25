@@ -1,0 +1,77 @@
+[
+  {
+    "id": "PAY-83491-LPS",
+    "data": "2026-05-25T14:32:00.000Z",
+    "clienteNome": "Carlos Henrique Silva",
+    "clienteEmail": "carlos.silva91@gmail.com",
+    "clienteCep": "66055-000",
+    "clienteEndereco": "Av. Nazaré, 842, Apt 502, Nazaré - Belém/PA",
+    "itens": [
+      {
+        "nome": "Mesa Madeira Maciça",
+        "servico": "Montagem",
+        "preco": 679.80
+      }
+    ],
+    "metodoPagamento": "pix",
+    "subtotal": 679.80,
+    "desconto": 67.98,
+    "total": 611.82,
+    "status": "aprovado",
+    "detalhes": {
+      "pixChave": "lopez@construcoes.pix"
+    }
+  },
+  {
+    "id": "PAY-74102-LPS",
+    "data": "2026-05-24T18:15:00.000Z",
+    "clienteNome": "Ana Beatriz Ferreira",
+    "clienteEmail": "anabeatrizf@yahoo.com.br",
+    "clienteCep": "68745-000",
+    "clienteEndereco": "Rua Senador Lemos, 1420, Centro - Castanhal/PA",
+    "itens": [
+      {
+        "nome": "Armário Planejado",
+        "servico": "Montagem",
+        "preco": 1588.90
+      }
+    ],
+    "metodoPagamento": "cartao",
+    "subtotal": 1588.90,
+    "desconto": 0,
+    "total": 1588.90,
+    "status": "aprovado",
+    "detalhes": {
+      "cardBrand": "Visa",
+      "installments": 6
+    }
+  },
+  {
+    "id": "PAY-30429-LPS",
+    "data": "2026-05-23T11:05:00.000Z",
+    "clienteNome": "Roberto Mendes Costa",
+    "clienteEmail": "roberto.mendes@outlook.com",
+    "clienteCep": "66635-110",
+    "clienteEndereco": "Rodovia Augusto Montenegro, 4300, Parque Verde - Belém/PA",
+    "itens": [
+      {
+        "nome": "Laje Treliçada 3m²",
+        "servico": null,
+        "preco": 319.90
+      },
+      {
+        "nome": "Compensado Naval 15mm",
+        "servico": null,
+        "preco": 149.90
+      }
+    ],
+    "metodoPagamento": "dinheiro",
+    "subtotal": 469.80,
+    "desconto": 46.98,
+    "total": 422.82,
+    "status": "pendente",
+    "detalhes": {
+      "trocoPara": 500.00
+    }
+  }
+]

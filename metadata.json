@@ -1,0 +1,6 @@
+{
+  "name": "Lopes Móveis e Construção",
+  "description": "Sua obra e seu lar em boas mãos. Compre móveis planejados sob medida em MDF, lajes treliçadas e muros pré-moldados de concreto com faturamento e controle de pagamentos real em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
